@@ -15,5 +15,30 @@
   image-rendering: pixelated;
 }
 #asgLives .lost, #lives .lost { filter: grayscale(1); opacity: .38; }
+
+/* The falling life uses the same nine-pixel heart as the life counter. */
+#app .lost-heart, #affinityShortcutGame .asg-lost-heart {
+  width: 54px;
+  height: 48px;
+  font-size: 0 !important;
+}
+#affinityShortcutGame .asg-lost-heart { width: 45px; height: 40px; }
+#app .lost-heart::before, #app .lost-heart::after,
+#affinityShortcutGame .asg-lost-heart::before,
+#affinityShortcutGame .asg-lost-heart::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: url("pixel-heart.png") center / 100% 100% no-repeat;
+  image-rendering: pixelated;
+}
+#app .lost-heart::before, #affinityShortcutGame .asg-lost-heart::before {
+  clip-path: polygon(0 0, 56% 0, 56% 25%, 44% 25%, 44% 50%, 56% 50%, 56% 75%, 44% 75%, 44% 100%, 0 100%);
+  transform: translate(-4px, 2px) rotate(-8deg);
+}
+#app .lost-heart::after, #affinityShortcutGame .asg-lost-heart::after {
+  clip-path: polygon(56% 0, 100% 0, 100% 100%, 44% 100%, 44% 75%, 56% 75%, 56% 50%, 44% 50%, 44% 25%, 56% 25%);
+  transform: translate(4px, -2px) rotate(8deg);
+}
 #affinityShortcutGame .asg-card-helper::before,
 #affinityShortcutGame .asg-card-helper::after { content: none !important; }

@@ -1344,7 +1344,7 @@ function playOhNo(){
   try{if(window.speechSynthesis&&window.SpeechSynthesisUtterance){const u=new SpeechSynthesisUtterance('Oh no!');u.lang='en-US';u.rate=.95;u.pitch=1.1;window.speechSynthesis.cancel();window.speechSynthesis.speak(u)}}catch(e){}
 }
 function makeLostHeart(){
-  const h=document.createElement('div');h.className='lost-heart';h.textContent='💔';h.style.right='34px';h.style.top='28px';
+  const h=document.createElement('div');h.className='lost-heart';h.style.right='34px';h.style.top='28px';
   h.style.setProperty('--tx',(-70+Math.random()*110)+'px');h.style.setProperty('--rot',(80+Math.random()*120)+'deg');
   game.appendChild(h);setTimeout(()=>h.remove(),1350);
 }
