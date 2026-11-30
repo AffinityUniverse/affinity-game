@@ -15,28 +15,9 @@
   image-rendering: pixelated;
 }
 #affinityShortcutGame #asgLives i.lost, #app #lives i.lost {
-  position: relative;
-  background: none;
-  filter: none;
-  opacity: .7;
-  transform: none;
-}
-#affinityShortcutGame #asgLives i.lost::before,
-#affinityShortcutGame #asgLives i.lost::after,
-#app #lives i.lost::before, #app #lives i.lost::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background: url("pixel-heart.png") center / 100% 100% no-repeat;
-  image-rendering: pixelated;
-}
-#affinityShortcutGame #asgLives i.lost::before, #app #lives i.lost::before {
-  clip-path: polygon(0 0, 56% 0, 56% 25%, 44% 25%, 44% 50%, 56% 50%, 56% 75%, 44% 75%, 44% 100%, 0 100%);
-  transform: translate(-1px, 1px);
-}
-#affinityShortcutGame #asgLives i.lost::after, #app #lives i.lost::after {
-  clip-path: polygon(56% 0, 100% 0, 100% 100%, 44% 100%, 44% 75%, 56% 75%, 56% 50%, 44% 50%, 44% 25%, 56% 25%);
-  transform: translate(1px, -1px);
+  filter: grayscale(1) !important;
+  opacity: .38 !important;
+  transform: none !important;
 }
 
 /* The falling life uses the same nine-pixel heart as the life counter. */
